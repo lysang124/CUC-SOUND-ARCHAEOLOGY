@@ -8,6 +8,6 @@
 
 ## GitHub Pages 部署
 
-将本目录内的 index.html、.nojekyll 和 README.md 上传至仓库根目录。进入 Settings → Pages，在 Build and deployment 下选择 Deploy from a branch，选择 main 分支和 / (root)，保存后等待发布。
+将本目录内的 index.html、.nojekyll 和 README.md 上传至仓库根目录。进入 Settings → Pages，在 Build and deployment 下选择 Deploy from a branch，选择 lysang123 分支和 / (root)，保存后等待发布。
 
 音频已嵌入网页。浏览器中新增的内容保存在本机，若要同步到仓库，请使用网页的导出功能，替换 index.html 后重新提交。发布前请确认录音与内容具备公开授权。
